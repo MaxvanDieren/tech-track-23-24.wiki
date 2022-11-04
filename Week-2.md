@@ -11,6 +11,6 @@ Na verder onderzoek kwam ik op twee gratis API's:
 1. https://www.balldontlie.io/#introduction
 2. https://github.com/swar/nba_api
 
-Van de twee lijkt de tweede API mij het meest interessant.
+Van de twee lijkt de tweede API mij het meest interessant aangezien deze de meeste data opgeeft.
 
 ## Concept 
