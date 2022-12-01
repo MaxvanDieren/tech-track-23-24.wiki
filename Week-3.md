@@ -1,3 +1,4 @@
+# Week 3
 In week drie ben ik begonnen met het maken van een echte interactieve visualisatie.
 In de tweede week heb ik onderzoek gedaan naar een concept en bijpassende api waar ik deze week verder op kon bouwen.
 
