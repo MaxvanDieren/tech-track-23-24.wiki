@@ -22,3 +22,7 @@ De website van Adam Argyle over Scroll Snap met de voorbeelden:
 https://oh-snap.netlify.app/
 
 ## Gast College
+Het gast college deze week was van Roos Verkade, zij is software engineer bij NOSop3, dit houdt in dat ze de samen met een ontwerper en journalist in een team de interactieve publicaties van de NOS bouwt.
+In het college heeft ze een aantal van haar projecten laten zien en uitgelegd hoe ze hier te werk aan ging. 
+De flitser webaplicatie vondt ik persoonlijk het meest interessant, hier wordt laten zien dat een flits bezorg bedrijf eigenlijk geen winst maakt, dit wordt gedaan op een hele intuïtieve manier die goed past bij het onderwerp.
+
