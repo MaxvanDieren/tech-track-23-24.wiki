@@ -1,7 +1,7 @@
 In week drie ben ik begonnen met het maken van een echte interactieve visualisatie.
 In de tweede week heb ik onderzoek gedaan naar een concept en bijpassende api waar ik deze week verder op kon bouwen.
 
-##Gast College
+## Gast College
 Deze week heb ik een  gastcollege bijgewoond van Wimer Hazenberg, Interactive Director bij Clarify. Clarify is een datavisualisatie/ information design bedrijf, ze vertalen complexe informatie naar heldere verhalen.
 
 In het college heeft Wimer de werkwijze van Clarify uitgelegd en een paar voorbeelden gegeven van cases waar hij aan heeft gewerkt. 
