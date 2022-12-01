@@ -20,3 +20,4 @@ De statische API:
 
 ## Concept 
 Ik wil een webpagina maken waar een gebruiker per speler statistieken kan opvragen.
+Doormiddel van een zoekbalk kan de gebruiker de naam van een speler intypen en bij deze de bijbehorende statistieken opvragen.
