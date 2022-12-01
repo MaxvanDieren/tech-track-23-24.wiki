@@ -15,6 +15,7 @@ scroll-snap-type: y mandatory;
 scroll-snap-align: start;
 scroll-snap-align: center;
 scroll-snap-align: end;
+
 `
 
 ### Gebruik 
