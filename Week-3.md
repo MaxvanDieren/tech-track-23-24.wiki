@@ -10,7 +10,7 @@ Bij clarify zijn er drie punten die centraal staan in hun werk:
 Consultancy, Design en Tech
 
 ### De case
-
+https://clarify.nl/cases/pbl
 Wimer liep ons door een opdracht heen waar hij aan heeft gewerkt voor de Nederlandse overheid, Nature Based Solutions.
 De opdrachtgever wou hier op een webpagina toekomst scenario's van de wereld aan de hand van klimaat veranderingen weergeven aan de hand van erg veel data.
 De doelgroep van het project waren leken en medewerkers van de overheid zelf.
