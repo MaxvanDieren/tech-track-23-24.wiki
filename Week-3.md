@@ -23,4 +23,5 @@ Het proces dat Clarify altijd aanhoud bij een project is als volgt:
 5. Development: hier wordt het ontwerp ongezet naar code.
 6. Reflectie: na iedere oplevering kijkt het clarify team terug op het project voor leer punten.
 
+De case van Clarify
 https://clarify.nl/cases/pbl
