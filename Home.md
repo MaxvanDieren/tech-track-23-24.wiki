@@ -1,4 +1,4 @@
-Welkom in mijn tech-track-22-23 wiki!
+Welkom in mijn tech-track-23-24 wiki!
 
 ## Inhoud
 In deze wiki leg ik mijn werkproces vast bij het maken van mijn NBA stats pagina. 
