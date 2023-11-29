@@ -1,5 +1,5 @@
 # Week 5
 
-Deze week is het me gelukt om de cirkels eerst per data waarde op schaal aftebeelden dmv. sqrtScale. Vervolgens plaatste ik ze verticaal naast elkaar op de x-as. 
-Later is het me gelukt om force toe te passen op de cirkels  en ze vanuit het midden van het svg te plaatsen. De afstand tussen de cirkels heb ik op basis van de sqrtScale ook bepaald om overlap te vermijden. De labels en cirkels zijn aan elkaar gebonden zodat deze altijd samen weer worden gegeven.
-Het lukte me niet de titels bij de getallen te plaatsen waardoor de visualisatie nog niet echt nuttig is.
+Deze week heb ik succesvol de cirkels op schaal afgebeeld op basis van hun datawaarden, gebruikmakend van sqrtScale. 
+Vervolgens heb ik ze horizontaal naast elkaar op de x-as geplaatst. Later slaagde ik erin om force toe te passen op de cirkels, waardoor ze nu vanuit het midden van de SVG worden gepositioneerd. Om overlapping te voorkomen, heb ik de afstand tussen de cirkels ook bepaald op basis van de sqrtScale. 
+De labels en cirkels zijn nu aan elkaar gekoppeld, zodat ze altijd samen worden weergegeven. Echter, het lukte me niet om de titels bij de getallen te plaatsen, waardoor de visualisatie nog niet optimaal is.
